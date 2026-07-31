@@ -1,0 +1,213 @@
+---
+title: "Prof. Gustavo P. Oliveira, D.Sc."
+image: "utils/me.png"
+about:
+  template: solana
+  image-shape: round # Deixa a imagem oval/circular
+  image-width: 13em
+  links:
+    - icon: envelope
+      text: "" 
+      href: mailto:gustavo.oliveira@ci.ufpb.br
+    - icon: github
+      text: ""
+      href: https://github.com/gcpeixoto
+    - icon: linkedin
+      text: "" 
+      href: https://linkedin.com/in/gcpoliveira
+    - icon: ""
+      text: Lattes
+      href: https://lattes.cnpq.br/2612838955804083
+    - icon: ""
+      text: RG
+      href: https://www.researchgate.net/profile/Gustavo_Peixoto_De_Oliveira    
+    - icon: ""
+      text: ORCID
+      href: https://orcid.org/0000-0002-4042-3548
+    - icon: ""
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=l06c74gAAAAJ&hl=en
+    - icon: ""  
+      text: Scopus
+      href: https://www.scopus.com/authid/detail.uri?authorId=57189712355
+    - icon: ""
+      text: "WoS"
+      href: https://www.webofscience.com/wos/author/record/ITT-3352-2023
+    - icon: ""
+      text: "SciProfiles"
+      href: https://sciprofiles.com/profile/2812210
+
+---
+
+## Olá! | Hello!  
+
+I'm an Adjunct Professor in the Scientific Computing Department at the [Center of Informatics](https://www.ci.ufpb.br/) of the [Federal University of Paraíba](https://www.ufpb.br/) (UFPB), located in the coastal city of [João Pessoa](https://maps.app.goo.gl/oEo69YbPCUWu1rUW8) – the easternmost point of the Americas. I am also a co-founder of the [TRIL Lab](https://tril.ci.ufpb.br), and leader of the [Holistic Computational Science and Engineering - HOCSE](https://tril.ci.ufpb.br/hocse) group.
+
+My work is deeply rooted in [Computational Science and Engineering - CSE](https://en.wikipedia.org/wiki/Computational_engineering). My foundational background comprises several subjects, including finite elements, transport phenomena, multiphase flows, numerical analysis, porous media, and reservoir modeling. More recently, my current research focuses on driving solutions for complex, modern challenges, especially energy transition and decarbonization, data life cycle, and applied AI.
+
+I developed this website as a digital portfolio to share my work, gather utilities, recommend colleagues, and provide insights into STEM and interdisciplinary topics. 
+
+Enjoy your stay, and don't hesitate to reach out if I can help you with a project or if you'd like to collaborate!
+
+
+## Resume
+
+Below are the core information about my professional background. Find full details on my academic production in the **TROIM** dimensions (*Teaching*, *Research*, *Outreach*, *Innovation*, and *Management*) by looking at the topside profile links or downloading my [Global CV](./pages/utils/global-resume.pdf).
+
+### Identification 
+
+- Nationality: Brazilian
+- Age: 39
+- Family status: married to Viviane and Theo's father.
+
+### Main roles
+
+- Adjunct Professor at the Scientific Computing Department - [Center of Informatics](http://www.ci.ufpb.br)
+- Collaborating Professor of the [Graduate Program in Informatics](https://ppgi.ci.ufpb.br)
+- Member of the Structuring Teaching Nucleus of the Undergraduate Program in Data Science and Artificial Intelligence (CI/UFPB)
+- Member of the [Brazilian Computer Society](http://www.sbc.org.br)
+- Member of the [Brazilian Society of Mechanical Sciences and Engineering](http://www.abcm.org.br) 
+
+### Previous roles
+
+- Coordinator of the [Graduate Program in Mechanical Engineering](https://sigaa.ufpb.br/sigaa/public/programa/portal.jsf?id=1870) (Mar 2024 - Apr 2025)
+- Vice-Coordinator of the [Graduate Program in Mechanical Engineering](https://sigaa.ufpb.br/sigaa/public/programa/portal.jsf?id=1870) (Apr 2022 - Mar 2024)
+- Director of Promotion and Academic-Scientific Actions at the UFPB's [International Cooperation Office](http://ufpb.br/acieng) (Feb 2022 - Dec 2022)
+
+### Education
+
+- Post-doc in Mechanical Engineering, State University of Rio de Janeiro, Brazil (Coordinator: Norberto Mangiavacchi)
+- Post-doc in Computational and Mathematical Modelling, Federal University of Paraíba, Brazil. (Coordinator: Waldir L. Roque)
+- D.Sc. in Mechanical Engineering, State University of Rio de Janeiro, Brazil. (Advisors: Norberto Mangiavacchi & Leonardo S. B. Alves)
+- Research Assistant Internship, École Polytechnique Fédérale de Lausanne, Switzerland (Advisor: John R. Thome)
+- M.Sc. in Metallurgical and Materials Engineering, PEMM-COPPE, Federal University of Rio de Janeiro, Brazil. (Advisors: José R. M. Pontes & Norberto Mangiavacchi)
+- Lic. in Mathematics, Federal Fluminense University/CECIERJ, Rio de Janeiro, Brazil
+
+### Languages
+
+- Portuguese: mother tongue
+- English: full professional skills
+- French: limited professional skills
+- Spanish: limited professional skills
+
+
+### Special grants and awards
+
+#### 2026
+- Research Productivity Fellow (PQ) 
+- Status: grantee for the 2026-2029 round
+- Funded by: CNPq/Brazil
+
+#### 2025
+- Lenilde de Sá Best Thesis Award 2024 
+- Advisee: José Wilker de Lima Silva (Mech. Engg. Grad. Program)
+- Awarded by: Federal University of Paraíba
+
+#### 2022
+- Oil and Gas Sectoral Fund (CT-PETRO)
+- Funded by: CNPq/Brazil
+
+#### 2018
+- Undergraduate Research National Call
+- Advisee: Marcos Ramon Bezerra dos Santos
+- Funded by: Brazilian Society of Mechanical Sciences and Engineering
+
+#### 2016
+- Post-Doc Fellowship "Score 10" - PDR 10
+- Funded by: FAPERJ/Brazil
+
+#### 2015
+- National Program for Post-Doctoral Studies - PNPD
+- Funded by: CAPES/Brazil
+
+#### 2011
+- Best Poster Award (International Workshop on Energy and Environment)
+- Awarded by: State University of Rio de Janeiro
+
+
+
+
+
+#### Recommended links
+
+- [co2ss Project](http://www.co2ssproject.com)
+- [Americo Cunha's website](http://www.americocunha.org)
+- [Gustavo Anjos's website](https://gustavorabello.github.io)
+- [Eduardo Freigedo's website](https://evitral.github.io)
+- [GESAR Lab @UERJ Brazil](https://www.gesar.uerj.br)
+- [LASER Lab @UFPB Brazil](https://laser.ci.ufpb.br)
+- [ASC Group @SINTEF Norway](https://www.sintef.no/en/digital/departments-new/department-of-mathematics-and-cybernetics/research-group-applied-computational-science/)
+- [Gibbon Code @NUIG Ireland](https://www.gibboncode.org)
+- [Snap @Stanford USA ](https://snap.stanford.edu)
+- [Paraview @Kitware USA ](https://www.paraview.org/)
+- [The Art of HPC](https://theartofhpc.com/)
+
+
+#### Afterwords
+
+<!-- QUOTATION -->
+<figure class="text-right">
+  <blockquote class="blockquote">
+    <p class="mb-0">“And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.”</p>
+  
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Source Title">The Holy Bible, Isaiah 33:6, apud: Introduction to Hydrodynamic Stability, by P. G. Drazin.</cite>
+  </figcaption>
+</figure>
+
+<!-- QUOTATION -->
+<figure class="text-right">
+  <blockquote class="blockquote">
+    <p class="mb-0">"Let my teaching drop as the rain, my speech distill as the dew, as the droplets on the fresh grass and as the showers on the herb."</p>
+  
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Source Title">(The Song of Moses), The Holy Bible, Deuteronomy 32:2, apud: "Drop Jet in Crossflow: ALE/Finite Element Simulations and Interfacial Effects. GPO's thesis</cite>
+  </figcaption>
+</figure>
+
+<!-- QUOTATION -->
+<figure class="text-right">
+  <blockquote class="blockquote">
+    <p class="mb-0">"God has hidden all the treasures of wisdom and knowledge in Christ. I say this so that no one will mislead you with arguments that merely sound good."</p>
+  
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Source Title">Letter to Colossians 2:2-4</cite>
+  </figcaption>
+</figure>
+
+
+<!-- QUOTATION -->
+<figure class="text-right">
+  <blockquote class="blockquote">
+    <p class="mb-0">"In the beginning was the [Λόγος], and the [Λόγος] was with God, and the [Λόγος] was God."</p>
+  
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Source Title">Book of John 1:1</cite>
+  </figcaption>
+</figure>
+
+<!-- QUOTATION -->
+<figure class="text-right">
+  <blockquote class="blockquote">
+    <p class="mb-0">"I am the [ὁδὸς | living way of walking through existence], the [ἀλήθεια | unconcealed and unpropositional truth beyond appearences], and the [ζωή | fullness of life towards genuine essence]."</p>
+  
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Source Title">Book of John 14:6a</cite>
+  </figcaption>
+</figure>
+
+<!-- QUOTATION -->
+<figure class="text-right">
+  <blockquote class="blockquote">
+    <p class="mb-0">"I have observed something else under the sun. The fastest runner doesn’t always win the race, and the strongest warrior doesn’t always win the battle. The wise sometimes go hungry, and the skillful are not necessarily wealthy. And those who are educated don’t always lead successful lives. It is all decided by chance, by being in the right place at the right time."</p>
+  
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Source Title">Book of Ecclesiastes 9:11 (NLT)</cite>
+  </figcaption>
+</figure>

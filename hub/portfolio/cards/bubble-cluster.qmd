@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Bubble dynamics</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Bubble cluster wake interaction</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/bubble-cluster.jpg"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Bubble cluster wake interaction"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This simulation test considers a cluster of three bubbles arranged in arc traveling amidst a contrary liquid stream. The leading bubble goes above two trailing bubbles placed side-by-side. The wake interaction of the leading bubble over the others is observed in this velocity field. Regions of high velocity gradients appear at the outermost lateral tips due to interface deformation. Such configuration looks like the V-flight of birds, air streams, and shedding of wingtip vortices.
+    </p>
+  </div>
+</div>
+```

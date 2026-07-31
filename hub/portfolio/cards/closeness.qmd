@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Graph theory</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Well placement</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/comp-clo.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Irregular 5-spot well pattern"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This figure is a "spot" of values that classify the local regions inside a petroleum reservoir as being of higher or lower consideration to implement well placement strategies for oil recovery based on the closeness centrality concept from graph theory. The red points make up a volume where the mathematical property stands out, thus suggesting that it is a region to be considered for production analysis.
+    </p>
+  </div>
+</div>
+```

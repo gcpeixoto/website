@@ -1,0 +1,20 @@
+---
+title: "Hub"
+---
+
+My personal knowledge hub is a collection of curated content for scientists, engineers, developers, and curious minds. It is organized into the following sections:
+
+## [Blog](../hub/blog.qmd)
+Essays, thoughts, technical discussions, and reflections on interdisciplinary topics, including programming, mathematics, and science.
+
+## [Courses](../hub/courses.qmd)
+Courses taught by me, including lecture notes, assignments, and other materials.
+
+## [Portfolio](../hub/portfolio.qmd)
+A summary of past and current scientific products, including research papers, software, and other contributions.
+
+## [Publications](../hub/pubs.qmd)
+Selected publications, including essentially journal articles. The list is organized by year and includes links to the full text when available.
+
+## [Tooling](../hub/tooling.qmd)
+A fast and practical library of code snippets, command-line cheat sheets, shortcuts, and recipes.

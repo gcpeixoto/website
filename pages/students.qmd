@@ -1,0 +1,11 @@
+---
+title: "Students"
+listing:
+  contents: ./utils/students.yml
+  type: default 
+  sort: "date desc" 
+  categories: true 
+  sort-ui: false
+  filter-ui: true 
+  fields: [title, author, date, categories, description] 
+---

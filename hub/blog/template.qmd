@@ -1,0 +1,24 @@
+---
+title: "Title"
+description: "Short"
+date: "2026-07-05"
+categories: [Key A, Key B, Key C]
+image: "" # Optional
+draft: true
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../blog.qmd">Blog</a></li>
+  <li class="breadcrumb-item active">Post</li>
+</ol>
+
+## Section 
+
+```{.python}
+# Code
+def foo():
+    print("bar")
+foo()
+```
+
+

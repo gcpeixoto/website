@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Electrochemistry</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Centrifugal effects</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/rotating-disk-simulation.jpg"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Centrifugal effects in a rotating disk flow simulation"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This snapshot is a frame of the simulation of a 3D simulation of a rotating disk flow displaying two fields overlapped. It simulates the dissolution in electrochemical cell experiment. The velocity field is observed by the streamlines varying from blue to red, descending from the top to the borders. Notably, the points of higher velocity occur at the brims of the circle in accordance to the centrifugal effects. On the other hand, the dissolution of the scalar field is represented by hoops which spread outward the central core.
+    </p>
+  </div>
+</div>
+```

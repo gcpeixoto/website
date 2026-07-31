@@ -1,0 +1,12 @@
+{
+  "hash": "9a8957c911d422b2fff53e321613d6bb",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Title\"\ndate: \"2026-07-05\"\ncategories: [Cat A, Cat B, Cat C]\ntoc: true\ntoc-depth: 2\ndraft: true\n---\n\n<ol class=\"breadcrumb\">\n  <li class=\"breadcrumb-item\"><a href=\"../tooling.qmd\">Tooling</a></li>\n  <li class=\"breadcrumb-item active\">Tool</li>\n</ol>\n\nText\n\n## \n```{bash}\n$ pwd\n```\n\n",
+    "supporting": [
+      "template_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

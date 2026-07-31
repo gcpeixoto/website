@@ -1,0 +1,43 @@
+project:
+  type: website
+
+execute:
+  freeze: auto  # re-render only when source changes
+
+website:
+  title: "Gustavo P. OLIVEIRA's homepage"
+  page-navigation: true           # previous/next buttons at the bottom of each page
+  back-to-top-navigation: true    # button to scroll back to the top of the page
+  search: true
+  navbar:
+    background: secondary
+    left:
+      - href: pages/index.qmd
+        text: Home      
+      - href: pages/rdi.qmd
+        text: Research          
+      - href: pages/hub.qmd
+        text: Hub      
+      - href: pages/consulting.qmd
+        text: Consulting
+      - href: pages/students.qmd
+        text: Students
+      - href: pages/contact.qmd
+        text: Contact
+    right:
+      - icon: ""
+        href: ""
+  page-footer: "Gustavo Oliveira | 2026 | All rights reserved."
+  repo-url: https://github.com/gcpeixoto/website
+
+
+format:
+  html:
+    lightbox: true
+    theme:
+      - sandstone    
+    css: styles.css
+    toc: false
+
+
+

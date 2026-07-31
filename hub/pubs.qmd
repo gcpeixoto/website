@@ -1,0 +1,17 @@
+---
+title: "Publications"
+listing:
+  contents: ./pubs/pubs.yml
+  type: default # 'table' | 'grid'
+  sort: "date desc" 
+  categories: true 
+  sort-ui: true 
+  filter-ui: true 
+  fields: [date, title, author, description] 
+  page-size: 10 # pagination (itens per page)
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../pages/hub.qmd">Hub</a></li>
+  <li class="breadcrumb-item active">Blog</li>
+</ol>

@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Biomechanics</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Cancellous bone / bone marrow</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/rev.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Cancellous bone / bone marrow"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Finite element mesh of a Representative Elementary Volume (REV) of the porous region made up by cancellous bone/bone marrow interface of a healthy subject.
+    </p>
+  </div>
+</div>
+```

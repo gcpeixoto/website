@@ -1,0 +1,4 @@
+### <span class="badge bg-dark">Discrete Math (5102001)</span> 
+
+- Ebook available [here](https://github.com/gcpeixoto/DISCMATH).
+

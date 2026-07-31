@@ -1,0 +1,177 @@
+- title: "Multifactorial Screening for Fine‐Scale Selection of CCS Industrial Clusters and Hubs in Brazil"
+  author: ""
+  date: "2026-01-01"
+  categories: ["CCS", "Energy"]
+  path: "https://doi.org/10.1002/ghg.70008"
+  description: "Greenhouse Gases: Sci. and Tech."
+
+- title: "Irregularly-bounded cross sections’ shape factors from high-order piecewise-polynomials"
+  author: ""
+  date: "2026-01-01"
+  categories: ["Numerical Methods", "Mechanical Sciences"]
+  path: "https://doi.org/10.1007/s40430-025-06239-9"
+  description: "J. of Braz. Soc. of Mech. Sci. and Engg."
+
+- title: "Cell-level deep learning as proxy model for reservoir simulation and production forecasting"
+  author: ""
+  date: "2025-01-01"
+  categories: ["Deep Learning", "Reservoir Simulation", "Petroleum Engineering"]
+  path: "https://doi.org/10.1007/s13202-024-01889-2"
+  description: "J. of Petr. Expl. and Prod. Tech."
+
+- title: "Matrix acidizing impact on the geomechanical properties in carbonate rocks: an experimental approach using acetic acid at different contact times"
+  author: ""
+  date: "2025-01-01"
+  categories: ["Geomechanics", "Petroleum Engineering"]
+  path: "https://doi.org/10.1007/s11043-025-09834-4"
+  description: "Mech. of Time-Dep. Mat."
+
+- title: "Analysis and forecast of emissions associated with electricity consumption in hospitals: Encouraging a net zero healthcare roadmap in Brazil"
+  author: ""
+  date: "2024-01-01"
+  categories: ["Energy", "Decarbonization"]
+  path: "https://doi.org/10.1016/j.enbuild.2024.114785"
+  description: "Energy & Buildings"
+
+- title: "Generalized functionals for qualification of geological carbon storage injection sites"
+  author: ""
+  date: "2024-01-01"
+  categories: ["CCS", "Geosciences"]
+  path: "https://doi.org/10.1016/j.ijggc.2024.104167"
+  description: "Int. J. of GHG Control"
+
+- title: "Numerical investigation of gas bubble interaction in a circular cross-section channel in shear flow"
+  author: ""
+  date: "2024-01-01"
+  categories: ["Fluid Mechanics", "Numerical Methods"]
+  path: "https://doi.org/10.3390/fluids9020032"
+  description: "Fluids"
+
+- title: "APyCE: A Python module for parsing and visualizing 3D reservoir digital twin models"
+  author: ""
+  date: "2023-01-01"
+  categories: ["Scientific Computing", "Reservoir Simulation", "Python"]
+  path: "https://doi.org/10.46690/ager.2023.06.07"
+  description: "Adv. in Geo-Energy Res."
+
+- title: "Indoor airflow dynamics in compartmentalized pneumology units equipped with variable-thickness MERV-13 filters"
+  author: ""
+  date: "2023-01-01"
+  categories: ["Fluid Mechanics", "Public Health"]
+  path: "https://doi.org/10.3390/buildings13041072"
+  description: "Buildings"
+
+- title: "International project-based learning: experiencing a multifaceted approach from refugees' knowledge"
+  author: ""
+  date: "2023-01-01"
+  categories: ["Education"]
+  path: "https://www.handbook-internationalisation.com/en/handbuch/gliederung/#/Beitragsdetailansicht/198/3727/International-project-based-learning---Experiencing-a-multifaceted-approach-from-refugees%25E2%2580%2599-knowledge"
+  description: "Intern. of Higher Educ."
+
+- title: "Optimal path planning for directional wells across flow units' many-targets"
+  author: ""
+  date: "2022-01-01"
+  categories: ["Petroleum Engineering", "Optimization"]
+  path: "https://doi.org/10.1007/s13202-023-01709-z"
+  description: "J. of. Petr. Expl. and Prod. Tech."
+
+- title: "One- and two-step semi-Lagrangian integrators for arbitrary Lagrangian-Eulerian finite element two-phase flow simulations"
+  author: ""
+  date: "2022-01-01"
+  categories: ["Numerical Methods", "Fluid Mechanics"]
+  path: "https://doi.org/10.1002/fld.5069"
+  description: "Int. J. for Num. Meth. in Fluids"
+
+- title: "Cumulative oil production in flow unit-crossing wells estimated by multilayer perceptron networks"
+  author: ""
+  date: "2021-01-01"
+  categories: ["Artificial Intelligence", "Petroleum Engineering"]
+  path: "https://doi.org/10.1007/s13202-021-01170-w"
+  description: "J. of. Petr. Expl. and Prod. Tech."
+
+- title: "Influence of high permeability subdomains on steam injection performance in heavy-oil reservoirs"
+  author: ""
+  date: "2021-01-01"
+  categories: ["Petroleum Engineering", "Reservoir Simulation"]
+  path: "https://doi.org/10.1016/j.petrol.2021.109388"
+  description: "J. of. Petr. Sci. and Tech."
+
+- title: "Poiseuille-Number-Based Kozeny-Carman Model for Computation of Pore Shape Factors on Arbitrary Cross Sections"
+  author: ""
+  date: "2021-01-01"
+  categories: ["Mechanical Sciences", "Numerical Methods"]
+  path: "https://doi.org/10.1007/s11242-021-01592-4"
+  description: "Transp. in Por. Med."
+
+- title: "CNN prediction enhancement by post-processing for hydrocarbon detection in seismic images"
+  author: ""
+  date: "2020-01-01"
+  categories: ["Deep Learning", "Geosciences"]
+  path: "https://doi.org/10.1007/s11242-021-01592-4"
+  description: "IEEE Access"
+
+- title: "Well placement subclustering within partially oil-saturated flow units"
+  author: ""
+  date: "2020-01-01"
+  categories: ["Petroleum Engineering", "Optimization"]
+  path: "https://doi.org/10.1016/j.petrol.2020.107730"
+  description: "J. of Petr. Sci. and Tech."
+
+- title: "Automatic classification of hydrocarbon leads in seismic images through artificial and convolutional neural networks."
+  author: ""
+  date: "2019-01-01"
+  categories: ["Deep Learning", "Geosciences"]
+  path: "https://doi.org/10.1016/j.cageo.2019.07.002"
+  description: "Comp. & Geosci."
+
+- title: "Constrained clustering approaches to identify hydraulic flow units in petroleum reservoirs"
+  author: ""
+  date: "2019-01-01"
+  categories: ["Data Science", "Petroleum Engineering"]
+  path: "https://doi.org/10.1016/j.petrol.2019.106732"
+  description: "J. of Petr. Sci. and Tech."
+
+- title: "Non-uniform injector/producer well pattern designs induced by morphology and anisotropy of flow units"
+  author: ""
+  date: "2019-01-01"
+  categories: ["Petroleum Engineering"]
+  path: "https://doi.org/10.1016/j.petrol.2019.106680"
+  description: "J. of Petr. Sci. and Tech."
+
+- title: "A Study on continuous and intermittent THAI processes in Brazil's Northeastern Region"
+  author: ""
+  date: "2018-01-01"
+  categories: ["Petroleum Engineering", "Energy"]
+  path: "https://doi.org/10.1080/10916466.2018.1458119"
+  description: "Petr. Sci. and Tech."
+
+- title: "Production zone placements based on maximum closeness centrality as strategy for oil recovery"
+  author: ""
+  date: "2017-01-01"
+  categories: ["Data Science", "Petroleum Engineering"]
+  path: "https://doi.org/10.1016/j.petrol.2017.06.016"
+  description: "J. of Petr. Sci. and Tech."
+
+- title: "Competitive placement of oil perforation zones in hydraulic flow units from centrality measures"
+  author: ""
+  date: "2016-01-01"
+  categories: ["Data Science", "Petroleum Engineering"]
+  path: "https://doi.org/10.1016/j.petrol.2016.06.008"
+  description: "J. of Petr. Sci. and Tech."
+
+- title: "ALE/finite element modeling of an unconfined bubble plume in periodic domain: bubble shape and oscillation analysis"
+  author: ""
+  date: "2015-01-01"
+  categories: ["Fluid Mechanics", "Numerical Methods"]
+  path: "https://doi.org/10.1007/s40430-015-0320-x"
+  description: "J. of the Braz. Soc. of Mech. Sci. and Engg."
+
+- title: "Drop jet in crossflow: ALE/Finite Element Simulations and interfacial effects"
+  author: "Gustavo Oliveira"
+  date: "2015-02-20"
+  categories: ["Finite Element Method", "Fluid Mechanics"]
+  path: "https://www.bdtd.uerj.br:8443/handle/1/11666"
+  description: "Dr. Oliveira's Ph.D. thesis"
+
+
+  

@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Healthcare engineering control</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Indoor comfort and air quality maintenance</h5>
+    <h6 class="card-subtitle text-muted">With advisee Camilo Alves</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/hospital-room.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Indoor comfort and air quality maintenance"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This figure illustrates a horizontal cross-section through the rooms of a healthcare unit. Uniformly spaced sampling points are distributed across each compartment to collect data at a height of 1.5 meters above the floor - the reference level required by Brazilian ANVISA regulations for evaluating the velocity field. Violin plots depict the distribution density of air velocity for three scenarios: no filtering, and the use of 1-inch and 2-inch MERV-13 filters integrated into the air-conditioning system as contaminant control measures.
+    </p>
+  </div>
+</div>
+```

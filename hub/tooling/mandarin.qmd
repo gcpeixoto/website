@@ -1,0 +1,27 @@
+---
+title: "Mandarin for Brazilians"
+date: "2026-07-22"
+categories: [Language, Mandarin]
+toc: true
+toc-depth: 2
+draft: false
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../tooling.qmd">Tooling</a></li>
+  <li class="breadcrumb-item active">Tool</li>
+</ol>
+
+## Study notes
+
+Find below a series of study notes based on the online Mandarin classes offered by UFPB/Dalian agreement. This material should be used for educational purposes only. (Portuguese only)
+
+| Lição | Conteúdo |
+|-------|----------|
+| [Lição 0](../media/mandarin/licao-0.pdf) | Fonética. Romanização. _Hanyu Pinyin_. |
+| [Lição 1](../media/mandarin/licao-1.pdf) | Apresentação pessoal. Sala de aula. Quem é você? |
+| [Lição 2](../media/mandarin/licao-2.pdf) | Apresentação Pessoal. Profissão. Você estuda ou trabalha? |
+| [Lição 3](../media/mandarin/licao-3.pdf) | Família e seus membros. Espaço e localização. Numerais e quantidades. |
+| [Lição 4](../media/mandarin/licao-4.pdf) | Obtendo informações. Viagem. Turismo. Localização. |
+| [Lição 5](../media/mandarin/licao-5.pdf) | Fazendo compras. Comendo em restaurantes. |
+| [Suplemento](../media/mandarin/licao-suplemento.pdf) | Miscelânea (traços, dicionários, artigos, links etc.) |

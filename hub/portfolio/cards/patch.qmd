@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Convolutional neural networks</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Detection of hydrocarbon geologic "leads"</h5>
+    <h6 class="card-subtitle text-muted">With Gabriel Leite</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/patch-area.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Detection of hydrocarbon geologic leads with convolutional neural networks"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Process of patch generation from a simple binary image and a 3x3 patch model running with stride of 2. New image patches (subimages) are collectible to form a larger patch bank used for training of convolutional neural networks (CNNs) only if the area of white pixels (lead region) overlaps the running patch area by a proportion defined as "lead-pixel local area". In this example, two (blue and purple) of the three patches are non-collectible and one of them is collectible (red). Finally, the CNN is implemented for pattern recognition in seismic images.
+    </p>
+  </div>
+</div>
+```

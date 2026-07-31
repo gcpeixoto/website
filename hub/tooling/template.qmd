@@ -1,0 +1,20 @@
+---
+title: "Title"
+date: "2026-07-05"
+categories: [Cat A, Cat B, Cat C]
+toc: true
+toc-depth: 2
+draft: true
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../tooling.qmd">Tooling</a></li>
+  <li class="breadcrumb-item active">Tool</li>
+</ol>
+
+Text
+
+## 
+```{bash}
+$ pwd
+```

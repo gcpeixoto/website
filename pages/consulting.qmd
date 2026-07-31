@@ -1,0 +1,17 @@
+---
+title: "Consulting"
+---
+
+Do you think I can help you with something? Let me know! Apart from technical opinions on matters related to my background, I can give you a hand with the following subjects:
+
+(*Acha que eu posso ajudar você em algo técnico ou com os temas abaixo? Entre em contato!*)
+
+- Software engineering supported by high-level numerical methods 
+
+- Holistic solutions for industry and/or applications based on computational engineering
+
+- Ad-hoc technical review & translation (especially PT-BR <--> EN)
+
+- Scientific writing, LaTex typesetting (for papers and publications) / *Escrita científica & formatação em LaTex (para artigos e publicações)*
+
+See [HOCSE/TRIL](https://tril.ci.ufpb.br/hocse) website for more information.

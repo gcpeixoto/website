@@ -1,0 +1,30 @@
+---
+title: "AI, ML, data lifecycle" 
+date: "2026-07-05"
+categories: [AI, machine learning, deep learning, data science, data engineering]
+toc: true
+toc-depth: 2
+draft: false
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../tooling.qmd">Tooling</a></li>
+  <li class="breadcrumb-item active">Tool</li>
+</ol>
+
+Curated books, courses, and tools on AI, ML, and data lifecycle.
+
+## Books and courses
+
+| Resource | Notes / author |
+|----------|----------------|
+| [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) | By Jake VanderPlas; free online edition covering NumPy, pandas, Matplotlib, and scikit-learn. |
+| [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com) | Free online book by Michael Nielsen. |
+| [Deep Learning](https://www.deeplearningbook.org) | By Ian Goodfellow, Yoshua Bengio, and Aaron Courville (MIT Press). |
+| [Deep Learning lectures](https://deeplearning.mit.edu) | MIT lecture series by Lex Fridman. |
+
+## AI-based artwork tools
+
+| Tool | Notes |
+|------|-------|
+| [DreamStudio](https://dreamstudio.ai) | Web interface for generating images with Stable Diffusion (Stability AI). |

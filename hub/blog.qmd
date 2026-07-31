@@ -1,0 +1,16 @@
+---
+title: "Blog"
+description: "Writings, thoughts, and technical essays."
+listing:
+  contents: blog         # /hub/blog
+  sort: "date desc"      # More recent first
+  type: default          # Classic blog format
+  categories: true
+  sort-ui: false
+  filter-ui: false
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../pages/hub.qmd">Hub</a></li>
+  <li class="breadcrumb-item active">Blog</li>
+</ol>

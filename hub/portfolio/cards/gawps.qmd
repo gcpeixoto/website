@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Research software engineering</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">GAWPS module</h5>
+    <h6 class="card-subtitle text-muted">With advisee Thiago Ney</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/gawps.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="GAWPS module"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Overview of computational routines designed for GAWPS (Graphical Analysis for Well Placement Strategy), a plug-in module for the MRST software. The technical basis was published in AGER Journal (<a href="https://doi.org/10.46690/ager.2022.01.04">10.46690/ager.2022.01.04</a>). GAWPS is useful for well profiling analysis and educational purposes.
+    </p>
+  </div>
+</div>
+```

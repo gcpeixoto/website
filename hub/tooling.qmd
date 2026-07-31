@@ -1,0 +1,19 @@
+---
+title: "Tooling"
+description: "Knowledge pills for everyday tasks."
+listing:
+  contents: tooling     # /hub/tooling
+  sort: "title asc"     # ABC... sorting
+  type: table           # Clean table 
+  categories: true      # Tag sidebar
+  sort-ui: true
+  filter-ui: true
+  fields: [title, categories, reading-time]
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../pages/hub.qmd">Hub</a></li>
+  <li class="breadcrumb-item active">Tooling</li>
+</ol>
+
+Use the category menu on the right or the search bar for content filtering.

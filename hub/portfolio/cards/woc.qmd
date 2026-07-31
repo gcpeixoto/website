@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Reservoir modeling</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Oil-water filled flow units</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/field.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Oil-water filled flow units"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This figure shows partially oil-filled flow unit models nearby an idealized flat oil-water contact horizon. Here, flow units are identified as volumes of the reservoir rock endowed with good fluid flow properties that share oil- and water-saturated zones. In discrete terms, these volumes are formed by clusters of cells connected according to a Moore's neighborhood criterion.
+    </p>
+  </div>
+</div>
+```

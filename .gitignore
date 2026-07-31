@@ -1,0 +1,8 @@
+README.html
+.venv
+.quarto
+/.quarto/
+**/*.quarto_ipynb
+_site
+/_*.local
+.vscode

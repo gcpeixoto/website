@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Digital rock physics</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Reservoir rock typing</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/reservoir.jpg"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Reservoir rock typing"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This is a 3D voxel representation of an oil well along with a neighbour set of discrete rocks. In the background, there is a portion of the reservoir field depicting its characteristics with the depth. (Based on the SPE10 model)
+    </p>
+  </div>
+</div>
+```

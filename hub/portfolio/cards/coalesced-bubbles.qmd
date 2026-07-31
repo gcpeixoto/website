@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">CFD</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Model of coalesced bubbles</h5>
+    <h6 class="card-subtitle text-muted">Collaboration with Gustavo Anjos</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/coalesced-bubble-iter82-time017.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Model of coalesced bubbles"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Here, the evolution of a two-phase model for two coalesced vapor bubbles immersed in a liquid continuum is studied. A Heaviside function marks the internal and external phases. The target is to perform verification steps for the numerical code as to its capability to deal with severe topological changes.</p>
+    </p>
+  </div>
+</div>
+```

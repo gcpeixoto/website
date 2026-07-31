@@ -1,0 +1,24 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Computational mathematics</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Particle trajectory abstraction
+</h5>
+    <h6 class="card-subtitle text-muted">Collaboration with Gustavo Anjos</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/ale-sl2.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Particle trajectory abstraction"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Space-time representation of a second-order semi-lagrangian scheme to describe fluid particles modeled in the context of the ALE/Finite Element method.
+    </p>
+  </div>
+</div>
+```

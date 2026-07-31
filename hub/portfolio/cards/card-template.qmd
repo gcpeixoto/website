@@ -1,0 +1,31 @@
+<!-- CARD TEMPLATE -->
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">CARD</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Title</h5>
+    <h6 class="card-subtitle text-muted">Subtitle</h6>
+  </div>
+
+   <img src="/hub/portfolio/images/5-spot.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Irregular 5-spot well pattern"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Card's bulk content.
+    </p>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">List item</li>
+  </ul>
+  <div class="card-footer text-muted">
+    2 days ago
+  </div>
+</div>
+```

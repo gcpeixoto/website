@@ -1,0 +1,41 @@
+---
+title: "Courses"
+description: "Courses taught by me, including lecture notes, assignments, and other materials."
+toc: true
+toc-depth: 3
+draft: false
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../pages/hub.qmd">Hub</a></li>
+  <li class="breadcrumb-item active">Courses</li>
+</ol>
+
+<!-- <div>
+  <a href="#graduate_courses" class="btn btn-dark" role="button">Go to Graduate Courses</a>
+  <a href="#short_courses" class="btn btn-dark" role="button">Go to Short Courses</a>
+</div>
+-->
+
+
+## Undergraduate Courses
+
+{{< include courses/grad/calcnum.qmd >}}
+{{< include courses/grad/dataviz.qmd >}}
+{{< include courses/grad/icd.qmd >}}
+{{< include courses/grad/matdisc.qmd >}}
+{{< include courses/grad/metscomps.qmd >}}
+
+## Graduate Courses {#graduate_courses}
+
+{{< include courses/pos/mecflu.qmd >}}
+{{< include courses/pos/num-methods.qmd >}}
+{{< include courses/pos/prodcient.qmd >}}
+{{< include courses/pos/modres.qmd >}}
+
+## Short Courses {#short_courses}
+
+{{< include courses/extra/bash.qmd >}}
+{{< include courses/extra/fmecd.qmd >}}
+{{< include courses/extra/fem-icmf.qmd >}}
+{{< include courses/extra/latex.qmd >}}

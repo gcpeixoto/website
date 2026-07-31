@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Digital image processing</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Pore matrix characterization</h5>
+    <h6 class="card-subtitle text-muted">Partnership with Valdecir Santos</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/pdi-pores-po.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Pore matrix characterization"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        Cross section of a porous medium water-agar beads (experiment by Wu et al., 2016) and OpenCV-based edge extraction to compose the grain and pore regions, respectively.
+    </p>
+  </div>
+</div>
+```

@@ -1,0 +1,59 @@
+---
+title: "Ambientes Virtuais em Python: Necessidade, Engenharia e o Papel do uv"
+description: "Por que isolar dependências é essencial e como venv, conda e o uv fazem isso por baixo dos panos."
+date: "2026-07-31"
+categories: [Python, DevTools, Unix]
+image: ""
+draft: false
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../blog.qmd">Blog</a></li>
+  <li class="breadcrumb-item active">Ambientes Virtuais em Python</li>
+</ol>
+
+Se dois projetos na sua máquina exigem versões diferentes de uma mesma biblioteca, você esbarra num problema simples: existe apenas **um** `site-packages` associado ao Python global, e instalar uma versão sobrescreve a outra. Isso quebra a reprodutibilidade. O "funciona aqui" torna-se acidente, não garantia. A solução é isolar cada projeto em seu próprio espaço de pacotes: um **ambiente virtual**.
+
+## A engenharia por trás
+
+Um ambiente virtual não é uma VM nem um contêiner. É uma pasta com uma convenção de caminhos que muda onde o Python procura módulos:
+
+```{.bash}
+.venv/
+├── bin/python -> /usr/bin/python3.12   # symlink para o interpretador base
+├── lib/python3.12/site-packages/       # pacotes isolados ficam aqui
+└── pyvenv.cfg                          # metadados do ambiente
+```
+
+O `pyvenv.cfg` avisa ao interpretador que ele está dentro de um ambiente virtual; isso muda o `sys.prefix` e faz o `site-packages` local entrar na frente na lista de busca (`sys.path`). O binário `python` dentro de `.venv/bin` costuma ser só um *symlink* para o interpretador original — nada é duplicado, exceto os pacotes instalados. O script `activate` é cosmético: só antepõe `.venv/bin` ao `PATH`. Por isso `.venv/bin/python script.py` funciona igual, ativado ou não.
+
+## As principais ferramentas
+
+- **`venv`**: nativo do Python (desde 3.3), isola pacotes mas não gerencia versões do interpretador nem resolve dependências com sofisticação.
+- **`virtualenv`**: predecessor do `venv`, mais rápido e flexível, ainda usado por compatibilidade e recursos extras.
+- **`pyenv`**: gerencia *versões* do Python via shims, sem tocar no Python do sistema — essencial no macOS.
+- **`conda`/`mamba`**: vai além de pacotes Python, empacotando também bibliotecas nativas (BLAS, CUDA); cada ambiente carrega seu próprio interpretador, o que o torna mais pesado.
+- **`pipenv`/`poetry`**: somam ao ambiente virtual um lockfile determinístico (`Pipfile.lock`/`poetry.lock`), resolvendo a falta de reprodutibilidade do `pip` puro.
+
+## Cuidados no macOS
+
+Não use o Python de sistema para desenvolver — instale o seu via Homebrew ou `pyenv`. Desde a [PEP 668](https://peps.python.org/pep-0668/), Python instalado via Homebrew marca o ambiente global como `EXTERNALLY-MANAGED`, e `pip install` fora de um `.venv` falha de propósito para proteger pacotes do sistema. Em Apple Silicon, atenção a builds `arm64` vs. `x86_64` (Rosetta) e ao caminho do Homebrew (`/opt/homebrew`); extensões nativas sem wheel pronto exigem `xcode-select --install`.
+
+## Onde entra o uv
+
+O `uv` (Astral, escrito em Rust) não substitui o mecanismo de ambiente virtual — ele opera sobre a mesma estrutura, só que muito mais rápido, unificando o papel de `pip` + `venv` + `pyenv` + `poetry`.
+
+```{.bash}
+uv venv                 # cria um .venv convencional
+uv add pandas           # adiciona dependência, atualiza pyproject.toml + uv.lock
+uv run python script.py # executa sempre dentro do .venv correto
+```
+
+Os ganhos vêm de um resolvedor em Rust (PubGrub), cache global de pacotes via hard links, e gerenciamento embutido de versões do Python — substituindo o `pyenv` sem tocar no Python do sistema, o que evita naturalmente o erro de `externally-managed-environment` no macOS.
+
+## Recomendação
+
+Para a maioria dos projetos — web, scripts, automação — `venv`/`uv` é hoje o caminho mais simples e reprodutível. `conda`/`mamba` ainda vale para projetos científicos com dependências nativas pesadas. No fundo, todas essas ferramentas fazem a mesma coisa: manipular `sys.path` e `PATH` para que o pacote importado dependa do diretório, não de uma instalação global compartilhada.
+
+
+⚠️ **Disclaimer:** Contento guiado por IA. Parcialmente revisado. Use sabiamente.

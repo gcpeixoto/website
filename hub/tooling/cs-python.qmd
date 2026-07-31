@@ -1,0 +1,228 @@
+---
+title: "CS - Python, Jupyter, and alike"
+description: "A personal cheat sheet of Python and Jupyter tips, tools and workflows."
+categories: [Python, Jupyter, rise.JS]
+toc: true
+toc-depth: 3
+draft: false
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../tooling.qmd">Tooling</a></li>
+  <li class="breadcrumb-item active">Tool</li>
+</ol>
+
+Personal notes on Python and Jupyter — installing packages the right way,
+teaching with notebooks, handling PDFs, data-visualization resources and a few
+recurring fixes.
+
+## Jupyter & JupyterLab
+
+### Install packages safely from a notebook
+
+Inside a notebook, `!pip install` and `!conda install` run in the *shell*,
+whose environment can differ from the *kernel's* Python — so packages may end
+up installed where the running kernel can't see them. The safe pattern ties the
+install to the current kernel's prefix (Anaconda assumed):
+
+```python
+import sys
+!conda install --yes --prefix {sys.prefix} <package>
+```
+
+For `pip`, the equivalent is `!{sys.executable} -m pip install <package>`.
+See [Jake VanderPlas's write-up](https://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/)
+for the full discussion.
+
+### Enable the Python debugger
+
+Use the `xeus-python` kernel (in the base env or a fresh conda env) together
+with the debugger extension:
+
+```bash
+conda install xeus-python notebook -c conda-forge
+jupyter labextension install @jupyterlab/debugger
+```
+
+Since JupyterLab 3.0 the visual debugger ships built in, so the
+`labextension install` step is only needed on older JupyterLab versions.
+See the [debugger](https://github.com/jupyterlab/debugger) and
+[xeus-python](https://github.com/jupyter-xeus/xeus-python) repositories.
+
+### Choose the browser Jupyter opens
+
+To open Jupyter in a browser other than the system default, generate a config
+and edit `c.ServerApp.browser` in `$HOME/.jupyter/jupyter_server_config.py`:
+
+```bash
+jupyter server --generate-config   # or: jupyter notebook --generate-config
+```
+
+```python
+# Default: ''
+c.ServerApp.browser = u'/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome %s'
+```
+
+The [`webbrowser`](https://docs.python.org/3/library/webbrowser.html#webbrowser.get)
+module lists the browsers you can register. More detail in
+[this discussion](https://github.com/jupyterlab/jupyterlab/issues/9565).
+
+### Lecturing with RISE
+
+[RISE](https://rise.readthedocs.io/en/stable/installation.html) turns a
+notebook into a reveal.js slideshow.
+
+#### Slideshow troubleshooting
+
+RISE once stopped working in Safari after updating to macOS Big Sur 11.2.3.
+Steps that fixed it:
+
+- With RISE 5.7.1 there was a dependency clash:
+
+```text
+pkg_resources.ContextualVersionConflict:
+(jedi 0.15.2 ... Requirement.parse('jedi>=0.16'), {'ipython'})
+```
+
+- `conda update jedi` would not bump `jedi` to 0.18 (available on PyPI). It only
+  worked with `conda update -c conda-forge jedi=0.17.2`, after a long
+  "frozen/flexible solve… solving environment…" wait.
+- After that, `Cell Toolbar > Slideshow` was visible in Safari, but the button
+  to launch the RISE slideshow never appeared.
+    - Current workaround: use Chrome (see [Choose the browser Jupyter opens](#choose-the-browser-jupyter-opens)).
+    - If it persists, run `jupyter-nbextension install rise --py --sys-prefix`
+      and the button should (luckily) show up.
+
+#### Customizing the chalkboard and themes
+
+- Browse available themes in the [reveal.js theme gallery](https://revealjs.com/themes/).
+- From RISE 5.7.1 the chalkboard colors are customizable. Options are documented
+  in the [reveal.js-plugins/chalkboard README](https://github.com/rajgoel/reveal.js-plugins/tree/master/chalkboard).
+- Example chalkboard configuration:
+
+```json
+"rise": {
+  "chalkboard": {
+    "boardmarkerWidth": 3,
+    "grid": {
+      "color": "rgb(50,50,10,0.5)",
+      "distance": 80,
+      "width": 2
+    }
+  }
+}
+```
+
+## Teaching, grading & publishing
+
+### Learning resources
+
+| Resource | Description |
+|---|---|
+| [Teaching and Learning with Jupyter](https://jupyter4edu.github.io/jupyter-edu-book/) | Reference e-book for anyone using Jupyter for lecturing. |
+| [Lorena Barba's group](https://lorenabarba.com) | Open-source code-sharing initiative with excellent Jupyter notebooks for CFD. |
+
+### Journals
+
+| Journal | Description |
+|---|---|
+| [Journal of Open Source Software (JOSS)](https://joss.theoj.org) | Open-source-focused journal; many machine-learning, data-science and Jupyter-based projects, with renowned people involved. |
+
+### Autograding tools
+
+Tools for testing Jupyter notebooks and managing assignments:
+
+| Tool | Description |
+|---|---|
+| [nbgrader](https://nbgrader.readthedocs.io/en/stable/) | Autograding and assignment management, by the Jupyter team. |
+| [autograde](https://github.com/cssh-rwth/autograde) | Autograding tool from CSSH, RWTH Aachen. |
+| [Otter-Grader](https://otter-grader.readthedocs.io/en/stable/) | Autograder from UC Berkeley. |
+
+See also: a [report comparing graders](https://infovis.cs.vt.edu/sites/default/files/Auto_Grading_Jupyter_Notebooks.pdf)
+and the alternative *Web-CAT*; a proposed fix for an alleged nbgrader security
+issue by [Aalto's SciComp group](https://scicomp.aalto.fi/aalto/jupyterhub-instructors/autograding/);
+and a [video](https://youtu.be/__yUvsV1xsU) on using a grader with GitHub
+Classroom, with its [handout](https://github.com/jkuruzovich/otter_helper).
+
+## Working with PDFs
+
+### PDF parsing & editing libraries
+
+| Library | Description |
+|---|---|
+| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | Text extraction; `pip install pdfminer.six`, then run `pdf2txt.py file.pdf` (added to PATH). |
+| [pypdf / PyPDF2](https://pypdf.readthedocs.io/) | General-purpose read/write. Note: PyPDF2 is deprecated — use the maintained `pypdf`. |
+| [WeasyPrint](https://doc.courtbouillon.org/weasyprint/stable/) | Convert HTML/CSS to PDF. |
+| [ReportLab](https://www.reportlab.com) | Programmatic PDF generation. |
+| [pyFPDF (fpdf2)](https://pyfpdf.github.io/fpdf2/) | PDF generation; port of PHP's FPDF. |
+| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | Python port of Puppeteer for headless Chrome/Chromium automation. |
+| [PDFKit](https://pdfkit.org) | JavaScript PDF generation for Node and the browser. |
+
+### Editing the font color of a PostScript-generated PDF
+
+An unfinished experiment (no clean solution yet). The goal was to recolor the
+black text of a LaTeX-generated PDF into a CMY-balanced color (after K = 0), to
+use up CMY printer cartridges. Two avenues to try:
+
+- Follow Stefano Chizzolini's approach with
+  [PDFClown](https://sourceforge.net/projects/clown/), sketched in
+  [this post](https://sourceforge.net/p/clown/discussion/607163/thread/bc191071/)
+  — though recent PDFClown versions may already bundle those isolated Java
+  elements.
+- Try [PyPDF2](https://pypi.org/project/PyPDF2/) in Python; there is a
+  [tutorial](https://realpython.com/creating-modifying-pdf/#setting-font-properties),
+  but changing font color looks hard. Left for the future.
+
+## Data visualization
+
+| Resource | Description |
+|---|---|
+| [PyViz](https://pyviz.org/tools.html) | Overview of the Python data-visualization ecosystem. |
+| [HoloViz](https://holoviz.org/index.html) | Modern project that integrates many visualization tools. |
+| [From Data to Viz](https://www.data-to-viz.com) | Guide to picking the right chart — a holistic, design-meets-data-science view. |
+| [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) | Book by Claus O. Wilke. |
+| [Interactive Dashboards and Data Apps with Plotly and Dash](https://github.com/PacktPublishing/Interactive-Dashboards-and-Data-Apps-with-Plotly-and-Dash) | Book by Elias Dabbas. |
+
+## Python snippets & fixes
+
+### CSV → Markdown table
+
+Use [MDTable](https://github.com/mzjp2/mdtable):
+
+```python
+from mdtable import MDTable
+MDTable('input.csv').save_table('output.md')
+```
+
+### Printing Unicode music symbols
+
+To print musical-note symbols you need a font capable of rendering the relevant
+Unicode block (see [this thread](https://stackoverflow.com/questions/48055887/python-how-to-specify-and-view-high-numbered-unicode-characters)
+and the [music Unicode chart](https://unicode.org/charts/PDF/U1D100.pdf)). For
+example, the G clef uses the `\U` escape:
+
+```python
+print('\U0001D120')
+```
+
+Few fonts handle music symbols; one option is
+[Bravura](https://github.com/steinbergmedia/bravura).
+
+### Python "gotchas"
+
+A collection of [Python "gotchas"](https://mrfuxi.github.io/blog/python-gotchas/)
+— surprising behaviors worth knowing about.
+
+### Fixing `ModuleNotFoundError` in VS Code's debugger
+
+When a virtual environment (e.g. a conda env) is involved, this is usually a
+`pip`/environment mismatch. To fix it:
+
+- Check that `which pip` points to the current environment. If not, install with
+  the environment's own interpreter: `python -m pip install <package>`, then
+  confirm with `pip list`.
+- Press `Cmd`/`Ctrl` + `Shift` + `P` and switch to the Python interpreter for
+  your environment.
+- Add `"env": { "PYTHONPATH": "${workspaceRoot}" }` to the relevant
+  configuration in `launch.json`.
+- Apply all of the above and restart VS Code.

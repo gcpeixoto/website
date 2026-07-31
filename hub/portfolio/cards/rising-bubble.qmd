@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">Two-phase flows</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Rising bubble dynamics</h5>
+    <h6 class="card-subtitle text-muted">Collaboration with Gustavo Anjos</h6>
+  </div>
+
+  <img src="/hub/portfolio/images/rising-bubble-show.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Rising bubble dynamics"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        On this triplex screen, different views of a spherical air bubble model are observed. In this simulation, the bubble rises immersed into a sugar syrup solution by action of a pressure gradient from below, which pushes up the gas mass. The views single out a slight "dimple-like" deformation after some time of the upward movement.
+    </p>
+  </div>
+</div>
+```

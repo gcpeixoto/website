@@ -1,0 +1,23 @@
+```{=html}
+<div class="card mb-3">
+  
+  <h3 class="card-header">CFD</h3>
+  
+  <div class="card-body">
+    <h5 class="card-title">Evolution of a Lamb-Oseen vortex</h5>
+    <h6 class="card-subtitle text-muted"></h6>
+  </div>
+
+  <img src="/hub/portfolio/images/CFL3-40x40-stepSL-iteracao33.png"
+       class="card-img-top d-block user-select-none lightbox"
+       style="height: 200px; object-fit: cover; object-position: center;"             
+       alt="Evolution of a Lamb-Oseen vortex"
+   />
+  
+  <div class="card-body">  
+    <p class="card-text">
+        This image comes from a 2D simulation of the evolution of a Lamb-Oseen vortex transporting a scalar field. The vortex turns in the counterclockwise direction forming a pictorial letter "S".
+    </p>
+  </div>
+</div>
+```

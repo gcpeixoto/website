@@ -1,0 +1,91 @@
+---
+title: "Portfolio"
+description: "Summary of past and current scientific products, including research papers, software, and other contributions."
+---
+
+<ol class="breadcrumb">
+  <li class="breadcrumb-item"><a href="../pages/hub.qmd">Hub</a></li>
+  <li class="breadcrumb-item active">Portfolio</li>
+</ol>
+
+
+<!-- BLOCK -->
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/5-spot.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/ale-sl2.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/lamb-oseen.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/bone-marrow.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/bubble-cluster.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/centrifugal.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/coalesced-bubbles.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/dist-to-trap.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/closeness.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/pdi-pores.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/nzh.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/gawps.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/hospital-room.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/instability.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/patch.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/rock-typing.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/rising-bubble.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/serpentine.qmd >}}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+{{< include portfolio/cards/woc.qmd >}}
+:::
+
+:::

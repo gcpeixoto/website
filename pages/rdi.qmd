@@ -1,0 +1,45 @@
+---
+title: "Research"
+---
+
+## Fields and areas
+
+Below is an informal and non-optimally arranged tree of fields of expertise and knowledge areas where I get involved with:
+
+- Fluid Mechanics
+	- Multiphase Flows
+	- Computational Fluid Dynamics
+- Scientific Computing 
+	- Computer Programming
+	- Symbolic Computing
+	- Mathematical Modelling
+	- Reservoir Modelling
+	- Data Science
+- Numerical Methods
+	- Finite Elements
+- Intelligent Systems
+	- Pattern Recognition	
+	- Artificial Intelligence
+
+## Voluntary Peer Review
+
+Venues where I have been invited to act as a voluntary peer reviewer.
+
+- Journal of the Brazilian Computer Society
+- MDPI - Processes
+- Scientific Reports - Springer Nature
+- International Communications in Heat and Mass Transfer
+- Advances in Geo-Energy Research
+- Advanced Theory and Simulations
+- Earth Science Informatics 
+- International Journal of Multiphase Flow
+- Journal of King Saud University - Science
+- Geoenergy Science and Engineering (former Journal of Petroleum Science and Engineering)
+- Journal of the Brazilian Society of Mechanical Sciences and Engineering
+- Natural Resources Research
+- Plos One
+- Trends in Computational and Applied Mathematics
+
+## Portfolio
+
+Excerpts and clippings of my scientific portfolio can be found in the [Portfolio](../hub/portfolio.qmd) section of my digital hub.
