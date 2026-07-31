@@ -1,0 +1,33 @@
+[
+  {
+    "listing": "/hub/tooling.html",
+    "items": [
+      "/hub/tooling/ai-data.html",
+      "/hub/tooling/law.html",
+      "/hub/tooling/cs-mrst.html",
+      "/hub/tooling/cs-python.html",
+      "/hub/tooling/cs-unix.html",
+      "/hub/tooling/cs-vim.html",
+      "/hub/tooling/scicomp.html",
+      "/hub/tooling/ccus.html",
+      "/hub/tooling/intellectual-property.html",
+      "/hub/tooling/mandarin.html",
+      "/hub/tooling/rejections.html",
+      "/hub/tooling/utilinks.html"
+    ]
+  },
+  {
+    "listing": "/pages/students.html",
+    "items": []
+  },
+  {
+    "listing": "/hub/pubs.html",
+    "items": []
+  },
+  {
+    "listing": "/hub/blog.html",
+    "items": [
+      "/hub/blog/ambientes-virtuais.html"
+    ]
+  }
+]
