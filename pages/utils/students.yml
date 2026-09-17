@@ -1,5 +1,18 @@
 
 # INTERNSHIPS
+
+- title: "Scientific machine learning methods for geological carbon storage"
+  author: "Gabriel Sette de Figueirêdo [[LinkedIn]](https://www.linkedin.com/in/gabriel-sette-de-figueirêdo-5ab06128a/)"
+  date: "2026-06-01"
+  categories: ["Internship", "Academic", "Data Science and Artificial Intelligence"]
+  description: "<span class='badge bg-warning text-dark'>Ongoing</span>"
+
+- title: "HPC for AI Program"
+  author: "Alonso da Costa Sousa Araujo [[LinkedIn]](https://www.linkedin.com/in/alonso-costa-3ab7a3286/)"
+  date: "2026-06-01"
+  categories: ["Internship", "Academic", "Data Science and Artificial Intelligence"]
+  description: "<span class='badge bg-warning text-dark'>Ongoing</span>"
+
 - title: "Energisa Internship Program in BI and Data Engineering"
   author: "Mariana da Silva Martins [[LinkedIn]](https://www.linkedin.com/in/profile-mariana-martins/)"
   date: "2026-01-01"
@@ -39,7 +52,31 @@
 
 # B.SC. CAPSTONES / TCC
 
-- title: "Riscos Sistêmicos Ambientais e as Duplas Funções de Mitigação das Tecnologias de Inteligência Artificial Consciente do Carbono"
+- title: "Machine Learning-Based Framework for Credit Scoring and Financial Health Analysis of Brazilian Companies"
+  author: "Thiago Rodrigues Cruz Justino [[LinkedIn]](https://www.linkedin.com/in/thiago-rodrigues-b8a328249/)"
+  date: "2026-08-15"
+  categories: ["B.Sc. Capstone", "Data Science and Artificial Intelligence"]
+  description: "<span class='badge bg-warning text-dark'>Ongoing</span>"
+
+- title: "Methods for Detecting Degeneration in Multimodal Language Models: State-of-the-Art and Perspectives"
+  author: "Caio Lucas da Silva Chacon [[LinkedIn]](https://www.linkedin.com/in/caiolchacon/)"
+  date: "2026-08-14"
+  categories: ["B.Sc. Capstone","Data Science and Artificial Intelligence"]
+  description: <span class='badge bg-success'>Completed</span>
+
+- title: "Architectural Refactoring of the FOCCUS Software"
+  author: "Carlos Alexandre Silva dos Santos [[LinkedIn]](https://www.linkedin.com/in/carlosalexandre422/)"
+  date: "2026-08-13"
+  categories: ["B.Sc. Capstone","Data Science and Artificial Intelligence"]
+  description: <span class='badge bg-success'>Completed</span>
+
+- title: "Data Serialization Performance Analysis for Environmental Asset Interoperability in the Brazilian Emissions Trading System"
+  author: "José Augusto da Silva Barbosa [[LinkedIn]](https://www.linkedin.com/in/josé-augusto-da-silva-barbosa-11b438252/)"
+  date: "2026-08-10"
+  categories: ["B.Sc. Capstone","Data Science and Artificial Intelligence"]
+  description: <span class='badge bg-success'>Completed</span>
+
+- title: "Systemic Environmental Risks and the Dual Mitigation Roles of Carbon-Aware Artificial Intelligence Technologies"
   author: "Gustavo Henrique de Carvalho Costa Filho"
   date: "2025-10-13"
   categories: ["B.Sc. Capstone","Data Science and Artificial Intelligence"]
@@ -70,6 +107,12 @@
   description: <span class='badge bg-success'>Completed</span>
 
 # B.SC. RESEARCH / IC
+
+- title: "Smart Bioacoustics for Avifauna Monitoring in Petroleum Operating Environments"
+  author: "Guilherme Rocha Sampaio [[LinkedIn]](https://www.linkedin.com/in/guilherme-rocha-sampaio-53b6b6272/)"
+  date: "2026-09-01"
+  categories: ["B.Sc. Research", "PIBITI-CNPq", "Data Science and Artificial Intelligence"]
+  description: "<span class='badge bg-warning text-dark'>Ongoing</span>"
 
 - title: "Plugin development for offshore conceptual engineering software"
   author: "José Augusto da Silva Barbosa [[LinkedIn]](https://www.linkedin.com/in/josé-augusto-da-silva-barbosa-11b438252/)"
